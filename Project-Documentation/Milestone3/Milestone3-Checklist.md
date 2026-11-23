@@ -1,24 +1,24 @@
-# Milestone 3 delivery checklist
+# Milestone 3 product checklist
 
-## Alexis: Azure deployment and evidence
+## Completed preparation
+- [x] Update the design report draft with Milestone 3 architecture, decisions, roles, risks, citations, and current status.
+- [x] Prepare Spring Boot source ZIP and Azure container image build script/notes.
+- [x] Prepare architecture, sitemap, UI, ER, and UML design assets.
+- [x] Prepare deployment runbook, verification template, screencast script/playbook, and report status checklist.
+- [x] Run local automated tests: 10 passed on H2 (November 22, 2026); this is not cloud verification.
 
-- [ ] Confirm access to the existing Azure subscription and review resource health, credits, and current charges.
-- [ ] Reuse the existing Container Apps, ACR, and MySQL resources if compatible; do not create additional billable resources until the cost plan is clear.
-- [ ] Deploy an immutable image tag and record the actual region, revision, image, and HTTPS URL.
-- [ ] Verify login, database connection, CRUD, validation, and persistence; remove the disposable test record.
-- [ ] Capture Azure portal and application evidence without exposing secrets.
-- [ ] Send Brandon the verified deployment facts, screenshots, and test results for the report and screencast.
+## Azure deployment and evidence — blocked/pending
+- [ ] Resolve Azure access denial through an approved GCU sign-in route. Do not bypass the institution's access policy.
+- [ ] Confirm current subscription, billing/credit status, existing Container Apps, ACR, and MySQL health/costs.
+- [ ] Confirm the planned/ongoing spend remains within the user-authorized $30 additional maximum before changing billable resources.
+- [ ] Build and deploy a uniquely tagged image using approved Azure resources.
+- [ ] Verify healthy revision, HTTPS login, database connection, CRUD, and persisted data after refresh.
+- [ ] Capture genuine Azure portal and app evidence, masking all credentials/secrets.
+- [ ] Record and upload the required 5–8-minute screencast; add its accessible URL.
+- [ ] Replace report placeholders with verified URL, region, image tag, test results, and evidence.
 
-## Brandon: report, Git, and screencast
-
-- [ ] Keep the application source, deployment documentation, and Git links current.
-- [ ] After receiving verified deployment evidence, update the final deployment, technical decisions, testing, and risk sections of the report.
-- [ ] Record and upload the required 5–8-minute screencast using the verified cloud URL and code walkthrough.
-- [ ] Assemble the final Design Report and source ZIP for Halo submission.
-
-## Joint review
-
-- [ ] Confirm the report matches the deployed code and Azure configuration.
-- [ ] Confirm repository, application, and screencast links are accessible.
-- [ ] Confirm no credentials or tokens appear in source, reports, screenshots, or video.
-- [ ] Complete the partner review before submission.
+## Partner/final submission — pending
+- [ ] Alexis reviews report, implementation, and test evidence against the rubric.
+- [ ] Confirm the repository and screencast links are accessible to the instructor.
+- [ ] Confirm the final ZIP contains the updated report and application source without credentials or build artifacts.
+- [ ] Submit final report and source ZIP in Halo only after all required cloud/screencast evidence is complete.
