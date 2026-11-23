@@ -1,0 +1,13 @@
+# Cloud Inventory Tracker Azure architecture
+
+```mermaid
+flowchart LR
+  U[User browser] -->|HTTPS| CA[Azure Container Apps\nSpring Boot 3.5.7]
+  CA -->|JDBC over TLS\nDB_URL from secret| DB[Azure Database for MySQL\ncloud_inventory]
+  CA -. image pull .-> ACR[Azure Container Registry]
+  SRC[GitHub repository] -->|source and Dockerfile| BUILD[Java 17 build]
+  BUILD -->|versioned container image| ACR
+  OPS[Azure portal / CLI] -->|revision, ingress, secrets| CA
+```
+
+Design notes: the browser reaches the app over HTTPS. The app connects to MySQL using the protected JDBC URL and least-privilege database credentials. The container image is built from the shared repository and pushed to the registry using authenticated access. The final report should use the actual verified region, revision, image tag, and URL after deployment; this diagram is the planned topology until then.
