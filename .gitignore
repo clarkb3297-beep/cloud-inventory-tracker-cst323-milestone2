@@ -1,4 +1,4 @@
-# Java / Maven
+# Java and Maven
 **/target/
 .mvn/wrapper/maven-wrapper.jar
 
@@ -7,6 +7,7 @@
 .env.*
 !.env.example
 application-local.properties
+*.local.properties
 
 # IDE and OS files
 .idea/

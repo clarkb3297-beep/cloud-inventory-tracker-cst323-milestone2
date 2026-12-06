@@ -1,0 +1,17 @@
+<!DOCTYPE html><html xmlns:th="http://www.thymeleaf.org"><head th:fragment="head(title)">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title th:text="${title} + ' | Cloud Inventory'">Cloud Inventory</title>
+<link rel="stylesheet" th:href="@{/vendor/bootstrap.min.css}"><link rel="stylesheet" th:href="@{/app.css}">
+</head><body>
+<nav th:fragment="nav" class="navbar navbar-dark mb-4"><div class="container py-2"><a class="navbar-brand fw-semibold" th:href="@{/items}">Cloud Inventory</a><span class="text-white-50">CST-323 · Brandon Clark</span></div></nav>
+<div th:fragment="message" th:if="${message}" class="alert alert-success" role="status" th:text="${message}"></div>
+<div th:fragment="fields">
+ <div th:if="${#fields.hasAnyErrors()}" class="alert alert-danger" role="alert">Please correct the highlighted fields.</div>
+ <div class="mb-3"><label for="name" class="form-label">Item name</label><input id="name" class="form-control" th:field="*{name}" maxlength="100" required><div class="field-error" th:errors="*{name}"></div></div>
+ <div class="mb-3"><label for="category" class="form-label">Category</label><input id="category" class="form-control" th:field="*{category}" maxlength="60" placeholder="Example: Office supplies" required><div class="field-error" th:errors="*{category}"></div></div>
+ <div class="row"><div class="col-md-6 mb-3"><label for="quantity" class="form-label">Quantity</label><input id="quantity" class="form-control" type="number" th:field="*{quantity}" min="0" max="1000000" required><div class="field-error" th:errors="*{quantity}"></div></div>
+ <div class="col-md-6 mb-3"><label for="unitPrice" class="form-label">Unit price (USD)</label><input id="unitPrice" class="form-control" type="number" th:field="*{unitPrice}" min="0" max="99999999.99" step="0.01" required><div class="field-error" th:errors="*{unitPrice}"></div></div></div>
+ <div class="mb-4"><label for="description" class="form-label">Description (optional)</label><textarea id="description" class="form-control" rows="3" th:field="*{description}" maxlength="500"></textarea><div class="field-error" th:errors="*{description}"></div></div>
+</div>
+<footer th:fragment="footer" class="container my-4 text-secondary small">CST-323 demonstration application · Use sample data only · MySQL persistence</footer>
+</body></html>

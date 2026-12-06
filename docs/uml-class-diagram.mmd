@@ -1,0 +1,16 @@
+classDiagram
+  class InventoryApplication { +main(args) }
+  class ItemController { +list() +add() +detail(id) +edit(id) +create(item) +update(id,item) +delete(id) }
+  class ItemService { +list() +get(id) +create(item) +update(id,item) +delete(id) }
+  class ItemRepository { <<interface>> JpaRepository~Item, Long~ }
+  class Item { +Long id +String name +String category +Integer quantity +BigDecimal unitPrice +String description }
+  class SecurityConfig { +users() +passwordEncoder() +security() }
+  class OperationLoggingAspect { +logOperation() }
+  class InventoryTests { +authenticatedCrudFlows() +validationBehavior() }
+  InventoryApplication ..> ItemController : Spring component scan
+  ItemController --> ItemService : uses
+  ItemService --> ItemRepository : uses
+  ItemRepository --> Item : persists
+  SecurityConfig ..> ItemController : protects routes
+  OperationLoggingAspect ..> ItemService : logs operations
+  InventoryTests ..> ItemController : integration tests
