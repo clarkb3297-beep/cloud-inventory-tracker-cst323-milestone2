@@ -26,7 +26,7 @@ The `docs` directory contains the Milestone 5 ER diagram, sitemap, UI wireframes
 
 Canonical repository: https://github.com/clarkb3297-beep/cloud-inventory-tracker-cst323-milestone2
 
-The Milestone 4 Maven workflow pull request [#1](https://github.com/clarkb3297-beep/cloud-inventory-tracker-cst323-milestone2/pull/1) remains open. Its [GitHub Actions run](https://github.com/clarkb3297-beep/cloud-inventory-tracker-cst323-milestone2/actions/runs/46293488561) succeeded on branch `milestone4-devops-ci`. That confirms the workflow check for that branch; it does not mean Milestone 5 source is merged into `main`.
+The Milestone 5 review branch is [milestone5-final](https://github.com/clarkb3297-beep/cloud-inventory-tracker-cst323-milestone2/tree/milestone5-final). It is pushed for review but is not merged into `main`. The Milestone 4 Maven workflow pull request [#1](https://github.com/clarkb3297-beep/cloud-inventory-tracker-cst323-milestone2/pull/1) remains open. Its [GitHub Actions run](https://github.com/clarkb3297-beep/cloud-inventory-tracker-cst323-milestone2/actions/runs/46293488561) succeeded on `milestone4-devops-ci`; that confirms the workflow check for that branch, not the Milestone 5 source.
 
 ## Cloud and presentation status
 
